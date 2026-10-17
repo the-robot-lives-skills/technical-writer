@@ -116,7 +116,7 @@ Run the five-pass proof edit (see `proof-editing-checklist.md`):
 - Apply consistent formatting (header levels, list styles, code fence languages)
 - Verify all internal links
 - Add missing cross-references
-- Ensure voice matches context (see `patterns/voice-and-tone.md`)
+- Ensure voice matches context (see `../patterns/voice-and-tone.md`)
 - Final read-through: does this *feel* right for the audience?
 
 ## Phase 6: Ship

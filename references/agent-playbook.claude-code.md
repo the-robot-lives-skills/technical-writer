@@ -88,17 +88,17 @@ steps:
       pattern from references/doc-types/. Define sections, their order,
       and what each covers. For large docs, identify section boundaries
       for incremental generation.
-    references: [patterns/information-architecture.md, patterns/structural-patterns.md]
+    references: [references/patterns/information-architecture.md, references/patterns/structural-patterns.md]
     output: Section outline with summaries
 
   - id: draft
     action: generate
     description: >
       Write each section following the outline. Use the appropriate voice
-      from patterns/voice-and-tone.md. Include working examples for every
+      from references/patterns/voice-and-tone.md. Include working examples for every
       concept. For files over 200 lines, write sections to temp files and
       compile.
-    references: [patterns/voice-and-tone.md, doc-types/{relevant-type}.md]
+    references: [references/patterns/voice-and-tone.md, references/doc-types/{relevant-type}.md]
     output: Complete draft
 
   - id: self-review
@@ -107,7 +107,7 @@ steps:
       Run the five-pass proof edit on your own draft. Pay special attention
       to accuracy (pass 2) — verify commands and code examples against the
       actual codebase. Fix issues inline.
-    references: [process/proof-editing-checklist.md]
+    references: [references/process/proof-editing-checklist.md]
     output: Reviewed draft with fixes applied
 
   - id: deliver
